@@ -138,12 +138,6 @@ Durante o desenvolvimento, foram praticados:
 
 A principal aprendizagem foi perceber como os conteúdos se conectam: as classes representam os pacientes, o array mantém os objetos durante a execução, os métodos calculam e resumem seus dados, e o DOM apresenta as informações e permite interagir com elas. A implementação também reforçou a importância de testar cenários diferentes, inclusive entradas inválidas, lista vazia, cancelamento de exclusão e falhas na consulta de CEP.
 
-## 12. Vídeo explicativo e entrega
-
-O vídeo deve ter entre 2 e 4 minutos, ser publicado no YouTube com visibilidade **Não listado** e ter o link inserido no campo da entrega no Moodle e nos comentários iniciais de `index.html` e `app.js`.
-
-Substitua o texto `[INSERIR LINK DO YOUTUBE NÃO LISTADO]` nesses dois arquivos pelo link real após publicar o vídeo. Não deixe o marcador na versão final enviada.
-
-## 13. Observação sobre os nomes dos métodos
+## 12. Observação sobre os nomes dos métodos
 
 Na lista resumida de arquivos da atividade aparece a expressão `gerarStatusAtendimento()`, enquanto os requisitos técnicos detalhados, a regra de sobrescrita e a coluna da tabela especificam `gerarResumoAtendimento()`. Este projeto utiliza `gerarResumoAtendimento()`, seguindo o nome indicado nos requisitos detalhados e no comportamento solicitado.
