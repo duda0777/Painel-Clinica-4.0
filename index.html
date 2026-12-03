@@ -1,0 +1,140 @@
+<!-- Nome: Eduarda do Nascimento Silva | Prontuário: SP3198375 -->
+<!-- Link do vídeo explicativo: [INSERIR LINK DO YOUTUBE NÃO LISTADO] -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Painel administrativo da Clínica de Bem-Estar para cadastro e acompanhamento de pacientes.">
+    <title>Painel Clínica 4.0 | Clínica de Bem-Estar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="cabecalho">
+        <div class="container cabecalho-conteudo">
+            <div class="marca">
+                <span class="marca-icone" aria-hidden="true">✚</span>
+                <span>CLÍNICA <strong>VIVA BEM</strong></span>
+            </div>
+            <div class="identificacao">
+                <span class="selo">PAINEL ADMINISTRATIVO · VERSÃO 4.0</span>
+                <h1>Gestão de <span>pacientes</span></h1>
+                <p>Informações e atendimentos organizados em um só lugar.</p>
+                <div class="dados-aluna">
+                    <span><b>Aluna:</b> Eduarda do Nascimento Silva</span>
+                    <span><b>Prontuário:</b> SP3198375</span>
+                    <span class="dado-identificacao"><b>Chave verificadora</b><strong id="chaveVerificadora">0</strong></span>
+                    <span class="dado-identificacao"><b>Tema aplicado</b><strong id="temaAplicado">Escuro</strong></span>
+                </div>
+            </div>
+            <div class="status-clinica"><span></span> Sistema ativo</div>
+        </div>
+    </header>
+
+    <main class="container conteudo">
+        <section class="boas-vindas">
+            <div>
+                <span class="sobretitulo">VISÃO GERAL</span>
+                <h2>Resumo da clínica</h2>
+                <p>Acompanhe os cadastros e os indicadores de atendimento.</p>
+            </div>
+            <div class="data-atual">PAINEL DE CONTROLE <span>●</span></div>
+        </section>
+
+        <section class="estatisticas" aria-label="Estatísticas da clínica">
+            <article class="stat-card">
+                <div class="stat-topo"><span>Total de pacientes atendidos</span><span class="stat-icone">♙</span></div>
+                <strong id="totalPacientes">0</strong>
+                <small>Registros na lista atual</small>
+            </article>
+            <article class="stat-card">
+                <div class="stat-topo"><span>Convênio</span><span class="stat-icone">＋</span></div>
+                <strong id="totalConvenio">0</strong>
+                <small>Atendimentos por convênio</small>
+            </article>
+            <article class="stat-card">
+                <div class="stat-topo"><span>Particular</span><span class="stat-icone">♡</span></div>
+                <strong id="totalParticular">0</strong>
+                <small>Atendimentos particulares</small>
+            </article>
+            <article class="stat-card destaque">
+                <div class="stat-topo"><span>Média geral de IMC</span><span class="stat-icone">⌁</span></div>
+                <strong id="mediaIMC">0,00</strong>
+                <small>Índice médio dos cadastrados</small>
+            </article>
+        </section>
+
+        <section class="card formulario-card">
+            <div class="titulo-secao">
+                <div><span class="sobretitulo">NOVO REGISTRO</span><h2>Cadastro de paciente</h2><p>Preencha os dados para adicionar um atendimento ao painel.</p></div>
+                <span class="etiqueta">✚ Novo paciente</span>
+            </div>
+            <form id="formPaciente">
+                <div class="grid-form">
+                    <div class="campo campo-grande">
+                        <label for="nome">Nome completo</label>
+                        <input type="text" id="nome" name="nome" placeholder="Digite o nome completo" autocomplete="name" required>
+                    </div>
+                    <div class="campo">
+                        <label for="tipo">Tipo de atendimento</label>
+                        <select id="tipo" name="tipo" required>
+                            <option value="Particular">Particular</option>
+                            <option value="Convenio">Convênio</option>
+                        </select>
+                    </div>
+                    <div class="campo" id="campoValorConsulta">
+                        <label for="valorConsulta">Valor da consulta (R$)</label>
+                        <input type="number" id="valorConsulta" name="valorConsulta" min="0.01" step="0.01" placeholder="Ex.: 180,00" required>
+                    </div>
+                    <div class="campo" id="campoCarteirinha" hidden>
+                        <label for="carteirinha">Número da carteirinha</label>
+                        <input type="text" id="carteirinha" name="carteirinha" placeholder="Informe a carteirinha" disabled>
+                    </div>
+                    <div class="campo">
+                        <label for="altura">Altura (m)</label>
+                        <input type="number" id="altura" name="altura" min="0.01" max="2.80" step="0.01" placeholder="Ex.: 1.70" required>
+                    </div>
+                    <div class="campo">
+                        <label for="peso">Peso (kg)</label>
+                        <input type="number" id="peso" name="peso" min="0.1" max="500" step="0.1" placeholder="Ex.: 70" required>
+                    </div>
+                    <div class="campo">
+                        <label for="cep">CEP</label>
+                        <input type="text" id="cep" name="cep" inputmode="numeric" maxlength="9" placeholder="00000-000" autocomplete="postal-code" required>
+                        <small id="mensagemCep" class="mensagem" aria-live="polite">O endereço será consultado automaticamente ao sair do campo.</small>
+                    </div>
+                    <div class="campo">
+                        <label for="cidade">Cidade / UF</label>
+                        <input type="text" id="cidade" name="cidade" placeholder="Preenchimento automático pelo ViaCEP" readonly required>
+                    </div>
+                </div>
+                <div class="acoes-form"><p>Confira os dados antes de salvar o cadastro.</p><button type="submit">Cadastrar paciente <span>→</span></button></div>
+            </form>
+        </section>
+
+        <section class="card tabela-card">
+            <div class="titulo-secao">
+                <div><span class="sobretitulo">ACOMPANHAMENTO</span><h2>Pacientes atendidos</h2><p>Os registros são exibidos automaticamente, sem recarregar a página.</p></div>
+                <span class="contador">Lista atualizada em tempo real</span>
+            </div>
+            <div class="tabela-container">
+                <table>
+                    <thead><tr><th>Paciente</th><th>Tipo</th><th>Cidade / UF</th><th>Altura</th><th>Peso</th><th>IMC</th><th>Classificação</th><th>Resumo / Financeiro</th><th>Ações</th></tr></thead>
+                    <tbody id="tabelaPacientes"></tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="nota-informativa">
+            <span class="nota-icone">i</span>
+            <p><strong>Nota do painel:</strong> os dados iniciais são exemplos para demonstração das funcionalidades. O IMC é um indicador calculado a partir de peso e altura e não substitui uma avaliação profissional individual.</p>
+        </section>
+    </main>
+
+    <footer><div class="container rodape"><div class="rodape-marca"><span>✚ Clínica Viva Bem · Painel de Saúde 4.0</span><span>Desenvolvido por Eduarda do Nascimento Silva</span></div><div class="rodape-identificacao"><span>Prontuário: <strong>SP3198375</strong></span><span>Chave: <strong id="chaveRodape">0</strong></span><span>Tema: <strong id="temaRodape">Escuro</strong></span></div></div></footer>
+    <script type="module" src="app.js"></script>
+</body>
+</html>
