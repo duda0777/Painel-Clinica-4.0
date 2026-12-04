@@ -1,6 +1,6 @@
 // Nome: Eduarda do Nascimento Silva | Prontuário: SP3198375
 // Chave verificadora: 0 (3 + 1 + 9 + 8 + 3 + 7 + 5 = 36; 36 % 9 = 0)
-// Link do vídeo explicativo: [INSERIR LINK DO YOUTUBE NÃO LISTADO]
+// Link do vídeo explicativo: [https://youtu.be/7lMHXkVjbu4]
 
 import Paciente from "./Paciente.js";
 import PacienteConvenio from "./PacienteConvenio.js";
